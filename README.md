@@ -2,8 +2,8 @@
 
 # 👋 Hi, I'm Umar Al-Mahfuz
 
-🔐 Aspiring Cybersecurity Engineer  
-🧠 Ethical Hacker | Web App Developer | Recon Specialist  
+🔐 Aspiring Network Engineer  
+🧠 Ethical Hacker | Web App Developer | Network Security Specialist  
 📍 Birmingham, UK
 
 ---
